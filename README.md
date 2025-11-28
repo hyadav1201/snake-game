@@ -2,6 +2,10 @@
 
 A classic Snake game built with HTML, CSS, and JavaScript.
 
+## Live Demo
+
+[Play the game here](https://snake-game-snowy-theta.vercel.app/)
+
 ## Features
 
 - Score tracking
@@ -28,3 +32,5 @@ A classic Snake game built with HTML, CSS, and JavaScript.
 - `index.html` - Main game structure
 - `style.css` - Game styling and layout
 - `script.js` - Game logic and functionality
+
+
